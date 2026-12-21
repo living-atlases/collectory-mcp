@@ -20,17 +20,17 @@
     "start:http": "node --import tsx src/http.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "cheerio": "^1.2.0",
-    "tsx": "^4.23.0",
+    "tsx": "^4.23.16",
     "xmllint-wasm": "^5.3.0",
     "zod": "^4.1.0"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.8",
     "typescript": "^5.9.3"
   },
   "optionalDependencies": {
-    "@napi-rs/keyring": "^2.1.0"
+    "@napi-rs/keyring": "^2.1.3"
   }
 }
